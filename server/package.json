@@ -7,7 +7,7 @@
   "license": "MIT",
   "private": false,
   "engines": {
-    "node": ">=18.12.1"
+    "node": ">=20.20.0"
   },
   "scripts": {
     "dev": "cross-env NODE_ENV=development nodemon --ignore documents --ignore vector-cache --ignore storage --ignore swagger --trace-warnings index.js",
@@ -85,7 +85,7 @@
     "pg": "^8.11.5",
     "pinecone-client": "^1.1.0",
     "pluralize": "^8.0.0",
-    "posthog-node": "^3.1.1",
+    "posthog-node": "^6.2.1",
     "pptxgenjs": "4.0.1",
     "prisma": "5.3.1",
     "slugify": "^1.6.6",

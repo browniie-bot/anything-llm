@@ -903,6 +903,18 @@
   resolved "https://registry.npmjs.org/@pkgr/core/-/core-0.1.1.tgz"
   integrity sha512-cq8o4cWH0ibXh9VGi5P20Tu9XF/0fFXl9EUinr9QfTM7a7p0oTA4iJRCQWppXR1Pg8dSM0UCItCkPwsk9qWWYA==
 
+"@posthog/core@^1.69.3":
+  version "1.69.5"
+  resolved "https://registry.yarnpkg.com/@posthog/core/-/core-1.69.5.tgz#4bb319825569b57e823838b616a77d9337a86dfa"
+  integrity sha512-bV8agwwX5aoN79BHqnDIvSWv94au032zINL+iVpCUS3YxlIPPY2RQhuUxtHyrGXNRMVyZDO7YtkLFC0JKEYr4w==
+  dependencies:
+    "@posthog/types" "^1.428.0"
+
+"@posthog/types@^1.428.0":
+  version "1.428.0"
+  resolved "https://registry.yarnpkg.com/@posthog/types/-/types-1.428.0.tgz#8018cfe956c3a89b4d3707bbc37ecf19cbde6d9a"
+  integrity sha512-L/sVni5NqCy1bgXvHPQo5bQiTRY5OHMxKU2m4dN8GyrjoHn1+c/zpQXauS7kBhVjVgr4F6kHfBTx3WKSnQnfrQ==
+
 "@prisma/client@5.3.1":
   version "5.3.1"
   resolved "https://registry.npmjs.org/@prisma/client/-/client-5.3.1.tgz"
@@ -1614,7 +1626,7 @@ aws4@^1.8.0:
   resolved "https://registry.npmjs.org/aws4/-/aws4-1.13.2.tgz"
   integrity sha512-lHe62zvbTB5eEABUVi/AwVh0ZKY9rMMDhmm+eeyuuUQbQ3+J+fONVQOZyj+DdrvD4BY33uYniyRJ4UJIaSKAfw==
 
-axios@^1.4.0, axios@^1.6.2:
+axios@^1.4.0:
   version "1.6.8"
   resolved "https://registry.npmjs.org/axios/-/axios-1.6.8.tgz"
   integrity sha512-v/ZHtJDU39mDpyBoFVkETcd/uNdxrWRrg3bKpOKzXFA6Bvqopts6ALSMU3y6ijYxbw2B+wPrIv46egTzJXCLGQ==
@@ -5994,13 +6006,12 @@ postgres-interval@^1.1.0:
   dependencies:
     xtend "^4.0.0"
 
-posthog-node@^3.1.1:
-  version "3.6.3"
-  resolved "https://registry.npmjs.org/posthog-node/-/posthog-node-3.6.3.tgz"
-  integrity sha512-JB+ei0LkwE+rKHyW5z79Nd1jUaGxU6TvkfjFqY9vQaHxU5aU8dRl0UUaEmZdZbHwjp3WmXCBQQRNyimwbNQfCw==
+posthog-node@^6.2.1:
+  version "6.2.1"
+  resolved "https://registry.yarnpkg.com/posthog-node/-/posthog-node-6.2.1.tgz#2df28455b5097fb5548a0bb99c762621f6f5dae0"
+  integrity sha512-0DjMZjO+yARJLjtCJHwVxxRBIH/v3DTU2ae98KfuJnsswZxsh2m5FNuBgrCnw/UiHHG5owSJMrkbBCw19s3zdw==
   dependencies:
-    axios "^1.6.2"
-    rusha "^0.8.14"
+    "@posthog/core" "^1.69.3"
 
 pptxgenjs@4.0.1:
   version "4.0.1"
@@ -6476,11 +6487,6 @@ rrweb-cssom@^0.8.0:
   version "0.8.0"
   resolved "https://registry.yarnpkg.com/rrweb-cssom/-/rrweb-cssom-0.8.0.tgz#3021d1b4352fbf3b614aaeed0bc0d5739abe0bc2"
   integrity sha512-guoltQEx+9aMf2gDZ0s62EcV8lsXR+0w8915TC3ITdn2YueuNjdAYh/levpU9nFaoChh9RUS5ZdQMrKfVEN9tw==
-
-rusha@^0.8.14:
-  version "0.8.14"
-  resolved "https://registry.npmjs.org/rusha/-/rusha-0.8.14.tgz"
-  integrity sha512-cLgakCUf6PedEu15t8kbsjnwIFFR2D4RfL+W3iWFJ4iac7z4B0ZI8fxy4R3J956kAI68HclCFGL8MPoUVC3qVA==
 
 safe-array-concat@^1.1.2:
   version "1.1.2"

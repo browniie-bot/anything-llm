@@ -127,7 +127,7 @@ const Telemetry = {
   flush: async function () {
     const client = this.client();
     if (!client) return;
-    await client.shutdownAsync();
+    await client.shutdown();
   },
 
   setUid: async function () {
